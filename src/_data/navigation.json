@@ -6,13 +6,23 @@
       "external": false
     },
     {
+      "text": "LinkedIn",
+      "url": "https://www.linkedin.com/in/joelrodelo",
+      "external": true
+    },
+    {
+      "text": "Dribbble",
+      "url": "https://dribbble.com/joelrodelo",
+      "external": true
+    },
+    {
       "text": "GitHub",
-      "url": "https://github.com/andybelldesign/hylia",
+      "url": "https://github.com/joelrodelo",
       "external": true
     },
     {
       "text": "Twitter",
-      "url": "https://twitter.com/andybelldesign",
+      "url": "https://twitter.com/joelrodelo",
       "external": true
     }
   ]

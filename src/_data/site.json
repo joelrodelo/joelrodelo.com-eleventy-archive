@@ -1,11 +1,11 @@
 {
   "showThemeCredit": true,
-  "name": "Hylia Starter Kit",
-  "shortDesc": "Hylia is a lightweight Eleventy starter kit to help you to create your own blog or personal website.",
-  "url": "https://hylia.website",
-  "authorEmail": "me@andy-bell.design",
-  "authorHandle": "@andybelldesign",
-  "authorName": "Andy Bell",
+  "name": "Joel Rodelo",
+  "shortDesc": "UX Designer & Head of DesignOps. Diseño productos digitales en retail y fintech, y comparto lo que aprendo sobre diseño, operaciones de diseño y nuevas tecnologías.",
+  "url": "https://joelrodelo.com",
+  "authorEmail": "hola@joelrodelo.com",
+  "authorHandle": "@joelrodelo",
+  "authorName": "Joel Rodelo",
   "enableThirdPartyComments": false,
   "maxPostsPerPage": 5
 }

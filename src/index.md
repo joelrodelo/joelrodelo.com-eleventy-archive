@@ -1,10 +1,12 @@
 ---
 layout: home
-title: A simple starter kit for Eleventy
-postsHeading: Latest posts
-archiveButtonText: See all posts
+title: Joel Rodelo — UX Designer & DesignOps
+postsHeading: Últimos artículos
+archiveButtonText: Ver todos los artículos
 socialImage: ''
 ---
-Hylia is a lightweight [Eleventy](https://11ty.io) starter kit with [Netlify CMS](https://www.netlifycms.org/) pre-configured, so that you can one-click install a progressive, accessible blog in minutes. It also gives you a well organised starting point to extend yourself.
+Hola, soy **Joel Rodelo**. Soy **UX Designer** y **Head of DesignOps** en [Grupo Coppel](https://www.coppel.com/), donde ayudo a equipos increíbles a crear productos digitales en las industrias de retail y fintech.
 
-Get started now by [deploying Hylia to Netlify.](https://app.netlify.com/start/deploy?repository=https://github.com/andybelldesign/hylia&stack=cms)
+Me apasiona el diseño, la música y las nuevas tecnologías. También soy mentor en [ADPList](https://adplist.org/mentors/joel-rodelo-madrid), donde acompaño a otras personas que están creciendo en diseño de producto.
+
+En este espacio escribo sobre diseño de experiencia, design operations y todo lo que voy aprendiendo en el camino.
